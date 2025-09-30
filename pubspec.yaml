@@ -1,0 +1,26 @@
+name: mobile_fuel_system
+description: A Flutter app for Pump Attendant in Mobile Fuel System.
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.2
+  http: ^1.1.0
+  shared_preferences: ^2.2.2
+  intl: ^0.18.1  # For date formatting
+  # Note: For SMS integration, add 'url_launcher: ^6.2.1' and use a service like Twilio via API. For offline, consider 'sqflite: ^2.3.0' later.
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
